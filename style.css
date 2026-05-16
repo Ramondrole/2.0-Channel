@@ -1,0 +1,81 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+
+    background: linear-gradient(135deg, #d88df5 0%, #81dff7 100%);
+    font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+    color: #3d0f6e;
+}
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 0 20px 0;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.logo-img {
+    height: 40px;
+    width: auto;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.2);
+    padding: 3px;
+}
+.logo h2 {
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: #3d0f6e;
+}
+.nav-links {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+.nav-links a {
+    text-decoration: none;
+    color: #3d0f6e;
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 8px 16px;
+    border-radius: 30px;
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(2px);
+    transition: all 0.2s ease;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+.nav-links a:hover {
+    background: rgba(255, 255, 255, 0.5);
+    transform: translateY(-2px);
+}
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+    }
+            
+    .logo {
+        justify-content: center;
+    }
+
+    .nav-links {
+        justify-content: center;
+    }
+            
+    .nav-links a {
+        padding: 6px 12px;
+        font-size: 0.85rem;
+    }
+}
